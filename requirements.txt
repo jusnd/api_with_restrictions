@@ -1,0 +1,3 @@
+Django==Django>=4.2,<5.0
+djangorestframework==3.12.1
+django-filter==2.4.0
